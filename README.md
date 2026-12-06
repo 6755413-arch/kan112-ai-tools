@@ -1,6 +1,6 @@
 # Kan112 AI 工具库 · 开放数据
 
-645 个中文可访问的 AI 工具与网站，带分类、定价模式、适用场景和评测摘要。
+652 个中文可访问的 AI 工具与网站，带分类、定价模式、适用场景和评测摘要。
 
 这是 [Kan112 AI网址导航](https://www.kan112.com) 站内工具库的完整导出，每月随站点更新同步一次。
 
@@ -10,9 +10,9 @@
 
 | 项目 | 数量 |
 |---|---|
-| 工具条目 | **645** |
+| 工具条目 | **652** |
 | 分类 | 8（AI对话 / AI绘画 / AI视频 / AI编程 / AI办公 / AI音频 / AI Agent / AI搜索） |
-| 带完整评测摘要 | 645 条（平均 539 字） |
+| 带完整评测摘要 | 652 条（平均 538 字） |
 | 标记为官方入口 | 8 条 |
 | 已停运（保留作历史记录） | 1 条 |
 
@@ -21,7 +21,7 @@
 | priceModel | 含义 | 条数 |
 |---|---|---|
 | `freemium` | 免费额度 + 付费档 | 484 |
-| `open_source` | 开源 / 可自部署 | 48 |
+| `open_source` | 开源 / 可自部署 | 55 |
 | `free` | 完全免费 | 47 |
 | `subscription` | 纯订阅制 | 16 |
 | `usage` | 按量计费 | 7 |
@@ -49,7 +49,8 @@
 | `vendor` | string \| null | 开发方 / 公司 |
 | `category` | string | 分类 id |
 | `categoryName` | string | 分类中文名 |
-| `url` | string | 官网地址 |
+| `url` | string | 官网 / 仓库地址 |
+| `detailUrl` | string | 站内详情页（含完整评测、截图与参数） |
 | `official` | bool | 是否已确认为官方入口 |
 | `intro` | string | 一句话定位 |
 | `suitableFor` | string | 适合谁用 |
@@ -63,6 +64,10 @@
 | `status` | `online` \| `offline` | 采集时入口是否可用 |
 | `offlineNote` | string \| null | 停运说明（仅有 `offline` 条目有值） |
 | `verifiedAt` | `YYYY-MM` | 该条数据最后核对的月份 |
+
+### 关于 `detailUrl`
+
+每条都带一个指向 [Kan112 AI网址导航](https://www.kan112.com) 详情页的地址，那里有完整评测、界面截图和参数表。数据只是索引，详情在这边——不是硬塞链接，是让你需要更多信息时有个地方去。
 
 ### 最小可用示例
 
