@@ -1,0 +1,42 @@
+[
+ {
+  "id": "chat",
+  "name": "AI对话",
+  "desc": "问答、写作、翻译、通用助手"
+ },
+ {
+  "id": "image",
+  "name": "AI绘画",
+  "desc": "文生图、改图、设计素材"
+ },
+ {
+  "id": "video",
+  "name": "AI视频",
+  "desc": "文生视频、数字人、剪辑"
+ },
+ {
+  "id": "code",
+  "name": "AI编程",
+  "desc": "代码补全、Agent 编程、全栈生成"
+ },
+ {
+  "id": "office",
+  "name": "AI办公",
+  "desc": "PPT、文档、表格、协作"
+ },
+ {
+  "id": "audio",
+  "name": "AI音频",
+  "desc": "配乐、配音、语音转写"
+ },
+ {
+  "id": "agent",
+  "name": "AI Agent",
+  "desc": "智能体搭建与自动化流程"
+ },
+ {
+  "id": "search",
+  "name": "AI搜索",
+  "desc": "带来源的问答与深度检索"
+ }
+]
