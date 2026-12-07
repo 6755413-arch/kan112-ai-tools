@@ -157,6 +157,8 @@ Counter(t['categoryName'] for t in data['tools']).most_common()
 ## 相关项目
 
 - [ai-tool-health](https://github.com/6755413-arch/ai-tool-health) — 同一批站点的可用性实测报告（每月）
+- [url-verdict](https://github.com/6755413-arch/url-verdict) — 俺把判定逻辑抽成的独立 CLI：三种 UA 对比，区分反爬伪装 / 真失效 / 地域边界。
+
 
 ---
 
